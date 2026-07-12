@@ -21,7 +21,8 @@ class SettingsDao extends DatabaseAccessor<AppDatabase>
   }
 
   Future<void> upsertSettings(HouseholdSettingsCompanion settings) {
-    return into(householdSettings).insertOnConflictUpdate(settings);
+    return into(householdSettings)
+        .insertOnConflictUpdate(settings.copyWith(id: const Value(0)));
   }
 
   Future<void> updateLastProcessedDate(DateTime date) {
