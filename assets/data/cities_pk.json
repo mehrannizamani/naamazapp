@@ -1,0 +1,20 @@
+[
+  { "id": "PK-KHI", "city": "Karachi", "latitude": 24.8607, "longitude": 67.0011, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-LHE", "city": "Lahore", "latitude": 31.5497, "longitude": 74.3436, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-ISB", "city": "Islamabad", "latitude": 33.6844, "longitude": 73.0479, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-RWP", "city": "Rawalpindi", "latitude": 33.5651, "longitude": 73.0169, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-FSD", "city": "Faisalabad", "latitude": 31.4504, "longitude": 73.1350, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-MUX", "city": "Multan", "latitude": 30.1575, "longitude": 71.5249, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-PEW", "city": "Peshawar", "latitude": 34.0151, "longitude": 71.5249, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-UET", "city": "Quetta", "latitude": 30.1798, "longitude": 66.9750, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-SKT", "city": "Sialkot", "latitude": 32.4945, "longitude": 74.5229, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-HYD", "city": "Hyderabad", "latitude": 25.3960, "longitude": 68.3578, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-GRW", "city": "Gujranwala", "latitude": 32.1877, "longitude": 74.1945, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-BHV", "city": "Bahawalpur", "latitude": 29.3956, "longitude": 71.6836, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-SGD", "city": "Sargodha", "latitude": 32.0836, "longitude": 72.6711, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-SUK", "city": "Sukkur", "latitude": 27.7052, "longitude": 68.8574, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-LRK", "city": "Larkana", "latitude": 27.5590, "longitude": 68.2123, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-ABT", "city": "Abbottabad", "latitude": 34.1463, "longitude": 73.2117, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-GIL", "city": "Gilgit", "latitude": 35.9208, "longitude": 74.3144, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 },
+  { "id": "PK-MZD", "city": "Muzaffarabad", "latitude": 34.3700, "longitude": 73.4711, "timezone": "Asia/Karachi", "utcOffsetHours": 5.0 }
+]
